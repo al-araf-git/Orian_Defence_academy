@@ -1,15 +1,16 @@
 @font-face{font-family:"Noto Serif Bengali";src:url(../fonts/noto-serif-bengali-bengali-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
 @font-face{font-family:"Noto Serif Bengali";src:url(../fonts/noto-serif-bengali-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2026}
-@font-face{font-family:"Hind Siliguri";src:url(../fonts/hind-siliguri-bengali-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
-@font-face{font-family:"Hind Siliguri";src:url(../fonts/hind-siliguri-bengali-600-normal.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
-@font-face{font-family:"Hind Siliguri";src:url(../fonts/hind-siliguri-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2026}
-@font-face{font-family:"Hind Siliguri";src:url(../fonts/hind-siliguri-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2026}
+/* Reading text: Tiro Bangla, with Noto Serif Bengali for its bold */
+@font-face{font-family:"Orian Text";src:url(../fonts/tiro-bangla-bengali-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
+@font-face{font-family:"Orian Text";src:url(../fonts/tiro-bangla-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2026}
+@font-face{font-family:"Orian Text";src:url(../fonts/noto-serif-bengali-bengali-wght-normal.woff2) format("woff2");font-weight:500 900;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
+@font-face{font-family:"Orian Text";src:url(../fonts/noto-serif-bengali-latin-wght-normal.woff2) format("woff2");font-weight:500 900;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2026}
 
 :root{--green:#0c3a2d;--grass:#1d5b44;--red:#b3261e;--track:#a93a2a;--chalk:#eef2ee;--ink:#14231d;--soft:#4b5d55;--rule:#c3cec7;
- --serif:"Noto Serif Bengali",serif;--sans:"Hind Siliguri",system-ui,sans-serif;--pad:clamp(1.25rem,4.5vw,4.5rem);--gap:clamp(5rem,11vw,9.5rem);--head:4.75rem;--ease:cubic-bezier(.2,.75,.2,1)}
+ --serif:"Noto Serif Bengali",serif;--text:"Orian Text",serif;--pad:clamp(1.25rem,4.5vw,4.5rem);--gap:clamp(5rem,11vw,9.5rem);--head:4.75rem;--ease:cubic-bezier(.2,.75,.2,1)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:var(--head);-webkit-text-size-adjust:100%}
-body{font:400 1.125rem/1.7 var(--sans);color:var(--ink);background:#fff;overflow-x:clip}
+body{font:400 1.125rem/1.7 var(--text);color:var(--ink);background:#fff;overflow-x:clip}
 img{display:block;max-width:100%}
 a{color:inherit}
 h1,h2,h3{font-family:var(--serif);line-height:1.35;text-wrap:balance}
@@ -20,7 +21,7 @@ h2{font-weight:750;font-size:clamp(2rem,4.3vw,3.6rem)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .skip{position:absolute;left:-99rem;z-index:20;background:#fff;padding:1rem}
 .skip:focus{left:0}
-.btn{display:inline-flex;align-items:center;min-height:3rem;padding:.55rem 1.4rem .4rem;border:0;font:600 1.0625rem/1.4 var(--sans);text-decoration:none;cursor:pointer;color:var(--ink);background:#fff;white-space:nowrap;transition:background-color .2s}
+.btn{display:inline-flex;align-items:center;min-height:3rem;padding:.55rem 1.4rem .4rem;border:0;font:600 1.0625rem/1.4 var(--text);text-decoration:none;cursor:pointer;color:var(--ink);background:#fff;white-space:nowrap;transition:background-color .2s}
 .btn-red{background:var(--red);color:#fff}.btn-red:hover{background:#8f1b15}
 .btn-green{background:var(--green);color:#fff}.btn-green:hover{background:var(--grass)}
 .link{display:inline-block;padding-block:.5rem;text-underline-offset:.35em;text-decoration-thickness:1px;font-weight:600}
@@ -128,16 +129,16 @@ tbody th{font-weight:600;width:24%}tbody td{width:38%}
 .apply{background:var(--green);color:#fff}
 .apply-in{padding-block:var(--gap);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:3rem clamp(2rem,5vw,5rem);align-items:start}
 .apply-side p{margin-top:1.2rem;max-width:26rem}
-.letter{background:#fff;color:var(--ink);padding:clamp(1.5rem,5vw,4.5rem);font:400 1.1875rem/1.9 var(--serif)}
+.letter{background:#fff;color:var(--ink);padding:clamp(1.5rem,5vw,4.5rem);font:400 1.25rem/1.9 var(--text)}
 .letter p+p{margin-top:1.2rem}
 .fill{line-height:2.7!important}
-.letter input,.letter select{font:600 1.125rem/1.5 var(--sans);color:var(--green);background:transparent;border:0;border-bottom:2px dotted var(--soft);border-radius:0;padding:.35rem .3rem .15rem;min-height:2.75rem;width:13rem;max-width:100%}
+.letter input,.letter select{font:600 1.125rem/1.5 var(--text);color:var(--green);background:transparent;border:0;border-bottom:2px dotted var(--soft);border-radius:0;padding:.35rem .3rem .15rem;min-height:2.75rem;width:13rem;max-width:100%}
 .letter .short{width:8rem}.letter select{width:auto;cursor:pointer;background:var(--chalk)}
 .keep{white-space:nowrap}
 .letter ::placeholder{color:#66776f;font-weight:400;opacity:1}
 .letter [aria-invalid=true]{border-bottom:2px solid var(--red);background:#fbeceb}
 .sign{text-align:right}.sign span{display:inline-block;min-width:8rem;font-weight:700;color:var(--green)}
-.err{color:var(--red);font:600 1.0625rem/1.6 var(--sans)}.err:empty{display:none}
+.err{color:var(--red);font:600 1.0625rem/1.6 var(--text)}.err:empty{display:none}
 .letter .btn{margin-top:1.5rem}
 
 .contact{padding-block:var(--gap);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3rem clamp(2rem,4vw,4rem);align-items:end}
@@ -152,7 +153,7 @@ address{font-style:normal;margin-block:1rem .5rem;max-width:24rem}
 .foot p{font:700 1.25rem var(--serif);margin-right:auto}.foot a{padding-block:.6rem}
 
 @media(max-width:1080px){
- .menu{display:inline-flex;align-items:center;min-height:2.9rem;padding:.4rem .2rem .2rem;border:0;background:none;color:inherit;font:600 1.0625rem var(--sans);cursor:pointer}
+ .menu{display:inline-flex;align-items:center;min-height:2.9rem;padding:.4rem .2rem .2rem;border:0;background:none;color:inherit;font:600 1.0625rem var(--text);cursor:pointer}
  .nav{position:absolute;top:100%;left:0;right:0;display:grid;gap:0;background:#fff;padding:.5rem var(--pad) 1.5rem;border-bottom:1px solid var(--rule);visibility:hidden;clip-path:inset(0 0 100%);transition:clip-path .35s var(--ease),visibility 0s .35s}
  .nav.is-open{visibility:visible;clip-path:inset(0);transition:clip-path .35s var(--ease)}
  .nav a{font:600 1.375rem/1.6 var(--serif);padding-block:.7rem .5rem;border-bottom:1px solid var(--rule)}
